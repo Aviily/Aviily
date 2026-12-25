@@ -39,7 +39,7 @@
       <p>One floating DSH widget that brings DeepSeek balance and spending together with Volcengine Ark plan quotas.</p>
       <ul>
         <li><code>1 DS</code>: balance, today's spend, and local ledger summaries.</li>
-        <li><code>2 火山</code> (Ark): five-hour, weekly, and monthly quotas for Agent Plan and Coding Plan.</li>
+        <li><strong>Ark</strong>: five-hour, weekly, and monthly quotas for Agent Plan and Coding Plan.</li>
         <li>Click or number-key tab switching, drag-to-position, and last-good data retained when a refresh fails.</li>
       </ul>
       <a href="https://github.com/Aviily/dsh-unified-usage/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-2EA043?style=flat-square&amp;logo=github&amp;logoColor=white" alt="dsh-unified-usage v1.0.0 release"></a>
