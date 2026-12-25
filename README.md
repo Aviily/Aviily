@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Aviily — Hello from a bright blue ocean horizon" width="100%">
+  <img src="./assets/banner.jpg" alt="Aviily — warm orange sunset clouds above silhouetted rooftops" width="100%">
 
   <h1>Hi there 👋, I'm Aviily</h1>
 
